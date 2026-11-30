@@ -1,6 +1,6 @@
 # Submission Report
 
-- Submission generated at 11/30/2026 at 22:23:07
+- Submission generated at 11/30/2026 at 22:33:33
 
 - Machine info: Linux runnervm3lb7s 7.0.0-1020-azure #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026 x86_64 GNU/Linux
 
@@ -191,9 +191,9 @@ Directory: .
 ------------------------------------------------------------------------------
 File                                         Lines     Exec  Cover   Missing
 ------------------------------------------------------------------------------
-src/lab.c                                      390      389    99%   481
+src/lab.c                                      389      389   100%
 ------------------------------------------------------------------------------
-TOTAL                                          390      389    99%
+TOTAL                                          389      389   100%
 ------------------------------------------------------------------------------
 ```
 
@@ -822,8 +822,7 @@ ParseStatus decode_frame(const uint8_t *frame, size_t length,
                            (unsigned)microseconds);
             return PARSE_INVALID;
         }
-        int udp_payload = udp.length >= 8 ?
-                          (int)udp.length - 8 : 0;
+        int udp_payload = (int)udp.length - 8;
         const char *checksum_text;
         if (udp.checksum == 0) {
             checksum_text = "none";
@@ -2025,14 +2024,14 @@ int main(void)
 ```
 
 ## Scripts Files
-Report generated on 11/30/2026 at 22:23:09
+Report generated on 11/30/2026 at 22:33:36
 
 
 ---
 
 ## End of Report
 
-SHA-256 Hash of the report: 94b76f571cf907ff3a3f2d447436f60cdcb277c6ffa21f88c04a0c7cb6c02cdd
+SHA-256 Hash of the report: bc0715f0d423fd5090400f33bfb2f71c8317f67e1aef6a5f31559ee4d9bc2201
 
 Do not edit the generated report. Any changes will be reported as academic dishonesty
 
