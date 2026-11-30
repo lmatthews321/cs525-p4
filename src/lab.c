@@ -478,8 +478,7 @@ ParseStatus decode_frame(const uint8_t *frame, size_t length,
                            (unsigned)microseconds);
             return PARSE_INVALID;
         }
-        int udp_payload = udp.length >= 8 ?
-                          (int)udp.length - 8 : 0;
+        int udp_payload = (int)udp.length - 8;
         const char *checksum_text;
         if (udp.checksum == 0) {
             checksum_text = "none";
